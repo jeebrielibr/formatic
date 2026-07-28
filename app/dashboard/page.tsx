@@ -23,7 +23,7 @@ export default async function DashboardPage() {
       {/* Welcome Header */}
       <div className="mb-8 flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
-          <h1 className="text-3xl font-bold tracking-tight text-slate-900 lg:text-[36px] lg:leading-[44px] lg:tracking-[-0.02em]">
+          <h1 className="text-3xl font-bold tracking-tight text-slate-900 lg:text-[36px] lg:leading-11 lg:tracking-[-0.02em]">
             {greeting}, {displayName}
           </h1>
           <p className="mt-1 text-slate-500">
@@ -32,10 +32,10 @@ export default async function DashboardPage() {
         </div>
         <div className="flex gap-2">
           <button className="p-2 bg-white border border-slate-200 rounded-full text-slate-600 hover:bg-green-50 hover:text-green-600 transition-colors">
-            <Bell className="h-[20px] w-[20px]" />
+            <Bell className="h-5 w-5" />
           </button>
           <button className="p-2 bg-white border border-slate-200 rounded-full text-slate-600 hover:bg-green-50 hover:text-green-600 transition-colors">
-            <Search className="h-[20px] w-[20px]" />
+            <Search className="h-5 w-5" />
           </button>
         </div>
       </div>
@@ -97,9 +97,9 @@ export default async function DashboardPage() {
           </p>
           <Link
             href="/dashboard/forms/new"
-            className="inline-flex items-center gap-2 bg-gradient-to-r from-green-600 to-emerald-600 text-white px-6 py-3 rounded-lg font-bold text-sm hover:opacity-90 transition-opacity shadow-sm"
+            className="inline-flex items-center gap-2 bg-linear-to-r from-green-600 to-emerald-600 text-white px-6 py-3 rounded-lg font-bold text-sm hover:opacity-90 transition-opacity shadow-sm"
           >
-            <Plus className="h-[18px] w-[18px]" />
+            <Plus className="h-4.5 w-4.5" />
             Buat Form Pertama
           </Link>
         </div>

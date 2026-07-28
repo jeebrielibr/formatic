@@ -147,7 +147,7 @@ export function PublicForm({
             <button
               type="submit"
               disabled={loading}
-              className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-green-600 to-emerald-600 px-6 py-3 text-base font-semibold text-white shadow-[0_4px_14px_0_rgba(34,195,94,0.3)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_8px_20px_0_rgba(34,195,94,0.4)] disabled:translate-y-0 disabled:opacity-50 disabled:shadow-none"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-linear-to-r from-green-600 to-emerald-600 px-6 py-3 text-base font-semibold text-white shadow-[0_4px_14px_0_rgba(34,195,94,0.3)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_8px_20px_0_rgba(34,195,94,0.4)] disabled:translate-y-0 disabled:opacity-50 disabled:shadow-none"
             >
               {loading ? (
                 <>

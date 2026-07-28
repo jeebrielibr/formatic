@@ -251,7 +251,7 @@ export function FormBuilder({
           <button
             onClick={handleSave}
             disabled={saving || isPending}
-            className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-green-600 to-emerald-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:opacity-90 disabled:opacity-50"
+            className="inline-flex items-center gap-2 rounded-lg bg-linear-to-r from-green-600 to-emerald-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:opacity-90 disabled:opacity-50"
           >
             <Save className="size-4" />
             {saving ? "Menyimpan..." : "Simpan"}

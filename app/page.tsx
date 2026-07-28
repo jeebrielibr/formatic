@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
+import { createClient } from "@/lib/supabase/client";
 import {
   MessageSquare,
   ArrowRight,
@@ -19,6 +20,14 @@ import {
 export default function LandingPage() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
+
+  useEffect(() => {
+    const supabase = createClient();
+    supabase.auth.getSession().then(({ data }) => {
+      setIsLoggedIn(!!data.session?.user);
+    });
+  }, []);
 
   return (
     <div className="min-h-screen bg-slate-50 font-sans text-slate-900 antialiased selection:bg-green-100">
@@ -51,18 +60,19 @@ export default function LandingPage() {
           </div>
 
           <div className="hidden items-center gap-4 md:flex">
-            <a href="/login" className="text-sm font-semibold text-slate-700 transition-colors hover:text-green-600">
-              Masuk
-            </a>
+            {!isLoggedIn && (
+              <a href="/login" className="text-sm font-semibold text-slate-700 transition-colors hover:text-green-600">
+                Masuk
+              </a>
+            )}
             <a
-              href="/register"
+              href={isLoggedIn ? "/dashboard" : "/register"}
               className="inline-flex items-center justify-center rounded-lg bg-gradient-to-r from-green-600 to-emerald-600 px-4 py-2 text-sm font-semibold text-white shadow-[0_4px_14px_0_rgba(34,195,94,0.3)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_8px_20px_0_rgba(34,195,94,0.4)]"
             >
-              Coba Gratis
+              {isLoggedIn ? "Dashboard" : "Coba Gratis"}
             </a>
           </div>
 
-          {/* Mobile Menu Button */}
           <button
             className="md:hidden"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -79,7 +89,12 @@ export default function LandingPage() {
             <a href="#alur" className="block text-sm font-medium text-slate-600" onClick={() => setMobileMenuOpen(false)}>Cara Kerja</a>
             <a href="#harga" className="block text-sm font-medium text-slate-600" onClick={() => setMobileMenuOpen(false)}>Harga</a>
             <a href="#faq" className="block text-sm font-medium text-slate-600" onClick={() => setMobileMenuOpen(false)}>FAQ</a>
-            <a href="/register" className="block rounded-lg bg-green-600 px-4 py-2 text-center text-sm font-semibold text-white">Coba Gratis</a>
+            <a
+              href={isLoggedIn ? "/dashboard" : "/register"}
+              className="block rounded-lg bg-green-600 px-4 py-2 text-center text-sm font-semibold text-white"
+            >
+              {isLoggedIn ? "Dashboard" : "Coba Gratis"}
+            </a>
           </div>
         )}
       </header>
