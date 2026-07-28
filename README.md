@@ -2,7 +2,7 @@
 
 # 📋 Formatic
 
-**Otomatisasi Formulir menuju Pesan WhatsApp**
+**Otomatisasi buat Formulir rapi kirm langsung ke pesan WhatsApp**
 
 [![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)](https://www.typescriptlang.org/)
@@ -242,24 +242,12 @@ Buka [http://localhost:3000](http://localhost:3000) 🎉
 
 ## 📖 Cara Kerja
 
-```
-┌──────────────────┐     ┌──────────────────┐     ┌──────────────────┐
-│  Buat Formulir   │────▶│  Bagikan Link     │────▶│  Responden Isi   │
-│  + Template WA   │     │  /f/[slug]        │     │  Form Publik     │
-└──────────────────┘     └──────────────────┘     └────────┬─────────┘
-                                                            │
-                                                            ▼
-                                                   ┌──────────────────┐
-                                                   │  Mesin Struk     │
-                                                   │  Otomatis        │
-                                                   └────────┬─────────┘
-                                                            │
-                                                            ▼
-                                                   ┌──────────────────┐
-                                                   │  Pesan WhatsApp  │
-                                                   │  + Kirim via WA  │
-                                                   │  + Salin Pesan   │
-                                                   └──────────────────┘
+```mermaid
+flowchart LR
+  A[Buat Formulir\n+ Template WA] --> B[Bagikan Link\n/f/[slug]]
+  B --> C[Responden Isi\nForm Publik]
+  C --> D[Mesin Struk\nOtomatis]
+  D --> E[Pesan WhatsApp\n+ Kirim via WA\n+ Salin Pesan]
 ```
 
 ## ⚠️ Kendala & Batasan (MVP)
@@ -285,15 +273,10 @@ Kontribusi sangat welcome! Cara berkontribusi:
 3. Commit perubahan (`git commit -m 'Add amazing feature'`)
 4. Push ke branch (`git push origin feature/amazing-feature`)
 5. Buka Pull Request
-
-## 📄 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
-
 ---
 
 <div align="center">
 
-Dibuat dengan ❤️ untuk UMKM Indonesia
+Dibuat oleh milikbersama.com 
 
 </div>
