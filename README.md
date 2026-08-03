@@ -36,19 +36,6 @@ Platform otomatisasi pemesanan dan komunikasi bagi **UMKM** di Indonesia — men
 - **Mobile-First** — formulir publik dioptimalkan untuk layar seluler, karena mayoritas responden UMKM mengakses via ponsel.
 - **Watermark** — *footer* "Dibuat dengan Formatic" pada formulir publik sebagai strategi akuisisi organik.
 
-## 🛠 Tech Stack
-
-| Layer | Technology |
-|---|---|
-| Framework | [Next.js 16](https://nextjs.org/) (App Router, React 19) |
-| Language | [TypeScript](https://www.typescriptlang.org/) |
-| Styling | [Tailwind CSS 4](https://tailwindcss.com/) + [shadcn/ui](https://ui.shadcn.com/) |
-| Auth & Database | [Supabase](https://supabase.com/) (PostgreSQL, Auth, RLS) |
-| Reorder | Tombol ▲/▼ (tanpa library) |
-| Validation | [Zod 4](https://zod.dev/) |
-| Icons | [Lucide React](https://lucide.dev/) |
-| Hosting | [Vercel](https://vercel.com/) (frontend) + [Supabase](https://supabase.com/) (backend) |
-
 ## 🚀 Quick Start
 
 ### Prerequisites
@@ -244,7 +231,7 @@ Buka [http://localhost:3000](http://localhost:3000) 🎉
 
 ```mermaid
 flowchart LR
-  A[Buat Formulir\n+ Template WA] --> B[Bagikan Link\n/f/[slug]]
+  A[Buat Formulir\n+ Template WA] --> B[Bagikan Link/f/slug]
   B --> C[Responden Isi\nForm Publik]
   C --> D[Mesin Struk\nOtomatis]
   D --> E[Pesan WhatsApp\n+ Kirim via WA\n+ Salin Pesan]
@@ -257,12 +244,6 @@ flowchart LR
 - **Performa** — waktu muat halaman formulir publik harus di bawah 2 detik (LCP < 2s).
 - **Keamanan** — Row Level Security (RLS) diterapkan secara ketat di Supabase untuk isolasi data antar-pengguna.
 - **Fitur yang dikecualikan dari MVP** — monetisasi, notifikasi real-time, logika kondisional, integrasi API pihak ketiga.
-
-## 🎯 Target Bisnis (MVP)
-
-- Validasi *Product-Market Fit* dalam waktu **30 hari** pasca-peluncuran.
-- Minimal **20 pengguna awal** (*beta testers*) dari segmen UMKM lokal.
-- Biaya operasional di bawah **Rp 50.000/bulan** dengan memanfaatkan *free tier* infrastruktur.
 
 ## 🤝 Contributing
 
